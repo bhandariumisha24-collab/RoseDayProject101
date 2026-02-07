@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cute Surprise</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+text-align:center;
+background:linear-gradient(45deg,#ffc0cb,#ff99cc,#ffb6c1);
+overflow:hidden;
+}
+
+h1{
+margin-top:40px;
+font-size:40px;
+color:darkred;
+text-shadow:0 0 10px white;
+}
+
+.box{
+background:white;
+width:70%;
+margin:auto;
+padding:30px;
+border-radius:20px;
+box-shadow:0 0 25px pink;
+margin-top:30px;
+}
+
+p{
+font-size:20px;
+line-height:1.7;
+}
+
+/* floating hearts */
+.heart{
+position:fixed;
+bottom:-10px;
+font-size:22px;
+color:red;
+animation:float 6s linear infinite;
+}
+@keyframes float{
+from{transform:translateY(0);}
+to{transform:translateY(-100vh);}
+}
+
+/* cute glowing button */
+a{
+display:inline-block;
+margin-top:20px;
+padding:12px 20px;
+background:hotpink;
+color:white;
+text-decoration:none;
+border-radius:12px;
+font-size:16px;
+}
+</style>
+</head>
+<body>
+
+<h1>💖 Surprise Opened 💖</h1>
+
+<div class="box">
+
+<p>
+And today meant so much to me in a way I can’t fully explain. When we held hands for the first time, it felt calm, safe, and honestly a little magical. It was such a small moment, but it stayed in my mind the whole day. I didn’t realize something so simple could make me feel that happy.
+
+In that moment, I just felt close to you, like everything around us got quieter. It made me wish I could hold your hand like that again and again, through all the little walks, the random days, and the important moments in life too. It’s not just about that one moment — it’s about how comfortable and happy I feel when I’m with you.
+
+I know life won’t always be perfect, and we’ll both have ups and downs, but I really want to keep being there for each other. I want to keep sharing laughs, small talks, and moments that slowly turn into beautiful memories.
+
+Today is something I’ll remember for a long time. You made an ordinary day feel special just by being there with me. Thank you for that. 🤍
+
+</p>
+<p>
+🌹 Happy Rose Day, Shreeraamm Babbyy 🌹  
+May our bond stay filled with trust, smiles, laughter, and beautiful memories.
+</p>
+
+<a href="index.html">⬅ Go Back Home</a>
+
+</div>
+
+<script>
+/* floating hearts animation */
+setInterval(function(){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.style.left=Math.random()*100+"%";
+heart.innerHTML="❤";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),6000);
+},400);
+</script>
+
+</body>
+</html>
